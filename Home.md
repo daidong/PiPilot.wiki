@@ -11,13 +11,14 @@ Welcome to the **Research Copilot** wiki — a community knowledge base for setu
 - **[Skills Catalog](Skills-Catalog)** — all 14 builtin skills with example prompts
 - **[Paper Wiki](Paper-Wiki)** — cross-project memory: how it works, costs, tools
 - **[Glossary](Glossary)** — artifact, skill, mention, session summary, and other terms
+- **[Context Compaction](Context-Compaction)** — how the agent's conversation is kept inside the LLM's context window: `transformContext`, persisted compaction state, restart-time orphan replay
 
 ## Where to go for what
 
 | I want to… | Go to |
 |---|---|
-| Ask a question or share a tip | [Discussions](https://github.com/daidong/PiPilot/discussions) |
-| Report a bug or request a feature | [Issues](https://github.com/daidong/PiPilot/issues) |
+| Ask a question or share a tip | [Discussions](https://github.com/DIR-LAB/Research-Pilot/discussions) |
+| Report a bug or request a feature | [Issues](https://github.com/DIR-LAB/Research-Pilot/issues) |
 | Read setup walkthroughs and guides | This wiki |
 | Read the code-level overview | [README](https://github.com/daidong/PiPilot/blob/main/README.md) and `CLAUDE.md` in the repo |
 
